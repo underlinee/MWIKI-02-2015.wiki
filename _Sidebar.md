@@ -1,0 +1,1 @@
+[SVG vs CANVAS] | [SVG vs CANVAS]
