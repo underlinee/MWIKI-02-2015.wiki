@@ -1,1 +1,2 @@
-[SVG vs CANVAS] | [SVG vs CANVAS]
+### 자료
+- [[SVG vs Canvas|SVG vs Canvas]]
